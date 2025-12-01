@@ -23,7 +23,6 @@ Perfect for learning, accessibility projects, or integrating into other apps.
 
 ## 📸 Screenshot
 ![Preview](./screenshot.png)  
-*Replace `screenshot.png` with your project screenshot file.*
 
 ---
 
